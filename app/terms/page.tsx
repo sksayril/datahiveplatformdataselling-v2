@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowLeft, Gavel, FileCheck, AlertTriangle, Scale } from 'lucide-react';
+import { ArrowLeft, Gavel, FileCheck, AlertTriangle, Scale, Shield } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useRouter } from 'next/navigation';
 
