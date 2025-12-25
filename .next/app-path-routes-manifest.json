@@ -1,0 +1,13 @@
+{
+  "/_not-found": "/_not-found",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/page": "/",
+  "/privacy/page": "/privacy",
+  "/terms/page": "/terms",
+  "/superadmin/page": "/superadmin",
+  "/api/order/route": "/api/order",
+  "/superadmin/login/page": "/superadmin/login",
+  "/api/verify/route": "/api/verify",
+  "/api/admin/data/route": "/api/admin/data"
+}

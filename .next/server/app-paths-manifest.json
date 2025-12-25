@@ -1,0 +1,13 @@
+{
+  "/_not-found": "app/_not-found.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/page": "app/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/terms/page": "app/terms/page.js",
+  "/superadmin/page": "app/superadmin/page.js",
+  "/api/order/route": "app/api/order/route.js",
+  "/superadmin/login/page": "app/superadmin/login/page.js",
+  "/api/verify/route": "app/api/verify/route.js",
+  "/api/admin/data/route": "app/api/admin/data/route.js"
+}
